@@ -21,7 +21,7 @@ This project aims to develop a machine learning system for predicting student ac
 Nkusi Kareresa Ange
 
 ## Class
-L5 SOD
+L5 SOD A
 
 ## GitHub
 angelo karera
